@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mikey Dorje &mdash; Links</title>
-  <meta name="description" content="Links to Mikey Dorje music, live techno jams, and releases on Bandcamp, YouTube, and Spotify.">
-  <meta property="og:title" content="Mikey Dorje &mdash; Links">
-  <meta property="og:description" content="Links to Mikey Dorje music, live techno jams, and releases on Bandcamp, YouTube, and Spotify.">
-  <meta property="og:type" content="website">
+  <title>Mikey Dorje &mdash; Spark</title>
+  <meta name="description" content="Spark by Mikey Dorje — out now on Bandcamp, Subvert, Spotify, and Tidal.">
+  <meta property="og:title" content="Mikey Dorje &mdash; Spark">
+  <meta property="og:description" content="Out now on Bandcamp, Subvert, Spotify, and Tidal.">
+  <meta property="og:type" content="music.album">
   <meta property="og:url" content="https://mikeydorje.com/links/">
+  <meta property="og:image" content="https://mikeydorje.com/links/SPARK.png">
   <meta name="theme-color" content="#050508">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
@@ -16,9 +17,10 @@
 
     body {
       min-height: 100vh;
+      min-height: 100dvh;
       display: grid;
       place-items: center;
-      padding: 36px 20px;
+      padding: 32px 20px;
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       background: #050508;
       color: rgba(255, 255, 255, 0.45);
@@ -29,22 +31,33 @@
     }
 
     .wrap {
-      width: min(440px, 100%);
+      width: min(400px, 100%);
       text-align: center;
     }
 
+    .cover {
+      display: block;
+      width: min(264px, 70vw);
+      aspect-ratio: 1 / 1;
+      margin: 0 auto 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #000000;
+      object-fit: cover;
+    }
+
     .title {
-      font-size: 16px;
+      font-size: 15px;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: rgba(255, 255, 255, 0.95);
       font-weight: 600;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .cta-group {
       display: grid;
-      gap: 12px;
+      gap: 11px;
     }
 
     .cta {
@@ -52,21 +65,22 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      padding: 16px 20px;
+      gap: 11px;
+      padding: 15px 20px;
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 14px;
       background: rgba(255, 255, 255, 0.03);
       color: rgba(255, 255, 255, 0.92);
       text-decoration: none;
       font-size: 13px;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.5px;
       font-weight: 500;
       font-family: inherit;
       line-height: 1.35;
       text-align: center;
       transition: all 0.22s ease;
       cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
       -webkit-appearance: none;
       appearance: none;
     }
@@ -84,22 +98,26 @@
     }
 
     .cta svg {
-      width: 16px;
-      height: 16px;
-      flex: 0 0 16px;
+      width: 18px;
+      height: 18px;
+      flex: 0 0 18px;
       transition: transform 0.2s ease, filter 0.2s ease;
-    }
-
-    .cta.youtube svg {
-      color: #ff0000;
     }
 
     .cta.bandcamp svg {
       color: #1da0c3;
     }
 
+    .cta.subvert svg {
+      color: #ffffff;
+    }
+
     .cta.spotify svg {
       color: #1ed760;
+    }
+
+    .cta.tidal svg {
+      color: #ffffff;
     }
 
     .cta:hover svg {
@@ -107,7 +125,7 @@
     }
 
     .copyright {
-      margin-top: 36px;
+      margin-top: 32px;
       font-size: 10px;
       letter-spacing: 1.4px;
       text-transform: uppercase;
@@ -122,25 +140,32 @@
 </head>
 <body>
   <main class="wrap">
-    <h1 class="title">Mikey Dorje</h1>
+    <img class="cover" src="SPARK.png" alt="Mikey Dorje — Spark cover art">
+    <h1 class="title">Mikey Dorje &mdash; Spark</h1>
 
     <div class="cta-group">
-      <!-- 1. Live Techno Jam on YouTube -->
-      <a class="cta youtube" href="https://www.youtube.com/watch?v=vp9oG1oMUEQ" target="_blank" rel="noopener noreferrer" aria-label="Live Techno Jam with M_MCHN on YouTube">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-        <span>Live Techno Jam with M_MCHN</span>
+      <!-- 1. Bandcamp -->
+      <a class="cta bandcamp" href="https://mikeydorje.bandcamp.com/album/spark" target="_blank" rel="noopener noreferrer" aria-label="Mikey Dorje — Spark on Bandcamp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg>
+        <span>Bandcamp</span>
       </a>
 
-      <!-- 2. Bandcamp EP -->
-      <a class="cta bandcamp" href="https://mikeydorje.bandcamp.com" target="_blank" rel="noopener noreferrer" aria-label="New EP Spark out now only on Bandcamp">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 6h11L11.2 18H.2L6.5 6Z"/></svg>
-        <span>New EP Spark out now only on Bandcamp</span>
+      <!-- 2. Subvert -->
+      <a class="cta subvert" href="https://www.subvert.fm/mikeydorje/spark" target="_blank" rel="noopener noreferrer" aria-label="Mikey Dorje — Spark on Subvert">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.85" stroke-linecap="round" aria-hidden="true"><path d="M4.22 19.78L4.89 19.11M8.81 15.19L15.19 8.81M19.11 4.89L19.78 4.22M16.47 9.54A11.00 2.98 -61.3 0 1 6.11 19.82M7.53 14.46A11.00 2.98 -61.3 0 1 17.89 4.18M17.73 9.56A11.00 5.50 -80.3 0 1 7.17 19.91M6.27 14.44A11.00 5.50 -80.3 0 1 16.83 4.09M18.66 9.18A11.00 7.19 -104.6 0 1 7.98 19.69M5.34 14.82A11.00 7.19 -104.6 0 1 16.02 4.31M19.28 8.63A11.00 7.78 -135.0 0 1 8.63 19.28M4.72 15.37A11.00 7.78 -135.0 0 1 15.37 4.72M4.31 16.02A11.00 7.19 14.6 0 1 14.82 5.34M19.69 7.98A11.00 7.19 14.6 0 1 9.18 18.66M4.09 16.83A11.00 5.50 -9.7 0 1 14.44 6.27M19.91 7.17A11.00 5.50 -9.7 0 1 9.56 17.73M4.18 17.89A11.00 2.98 -28.7 0 1 14.46 7.53M19.82 6.11A11.00 2.98 -28.7 0 1 9.54 16.47"/></svg>
+        <span>Subvert</span>
       </a>
 
-      <!-- 3. Spotify Link -->
-      <a class="cta spotify" href="https://open.spotify.com/artist/2i0W2ULTtPnarfN4Xtk2R9" target="_blank" rel="noopener noreferrer" aria-label="Listen to more of Mikey Dorje on Spotify">
+      <!-- 3. Spotify -->
+      <a class="cta spotify" href="https://open.spotify.com/album/0y87P5L4rjNMxxHyxFoUrG" target="_blank" rel="noopener noreferrer" aria-label="Mikey Dorje — Spark on Spotify">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.5 17.32a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.55-1.16a.75.75 0 1 1-.33-1.46c4.57-1.04 8.5-.59 11.66 1.34.36.22.47.69.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.99-8.16-2.56-11.98-1.4a.94.94 0 1 1-.55-1.79c4.37-1.33 9.8-.69 13.51 1.59.44.27.58.85.31 1.29zm.13-3.4C15.27 8.45 8.84 8.22 5.21 9.32a1.13 1.13 0 1 1-.66-2.16c4.17-1.27 11.27-1.02 15.7 1.61a1.13 1.13 0 0 1-1.15 1.94z"/></svg>
-        <span>More on Spotify</span>
+        <span>Spotify</span>
+      </a>
+
+      <!-- 4. Tidal -->
+      <a class="cta tidal" href="https://tidal.com/album/spark/576399782" target="_blank" rel="noopener noreferrer" aria-label="Mikey Dorje — Spark on Tidal">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z"/></svg>
+        <span>Tidal</span>
       </a>
     </div>
 
